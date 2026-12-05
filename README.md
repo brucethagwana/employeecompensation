@@ -62,7 +62,7 @@ To prevent non-deterministic outputs and silent rounding drift in regulatory and
 ### Mathematical & Precision Guardrails
 
 * **Banach Fixed-Point Contraction (Functional Analysis):** Multi-agent policy refinement loops are modeled as contraction operators over grounded policy states so iterative verification converges deterministically toward a unique fixed point with verifiable node lineage.
-* **$\varepsilon$-$\delta$ Boundary Continuity (Real Analysis):** Progressive tax brackets and clawback thresholds enforce continuity bounds so small compensation deltas ($\delta$) cannot trigger discontinuous liability spikes ($\varepsilon$).
+* **$\varepsilon$ - $\delta$ Boundary Continuity (Real Analysis):** Progressive tax brackets and clawback thresholds enforce continuity bounds so small compensation deltas ($\delta$) cannot trigger discontinuous liability spikes ($\varepsilon$).
 * **Measure-Theoretic Temporal Sourcing:** Multi-cycle payroll streams (weekly, bi-weekly, semi-monthly, monthly) and cross-jurisdictional rule windows are modeled as measurable event intervals supporting point-in-time historical reconstruction.
 * **Numerical Error-Bound Enforcers & Scaled Arithmetic:** Runtime error-bound checks guard multi-step summations and currency conversions prior to commit, paired with scaled `long` arithmetic in hot compute paths and `String`-backed `BigDecimal` (using `.compareTo()` rather than `.equals()`) across persistence and API boundaries.
 
