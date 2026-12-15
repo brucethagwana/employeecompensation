@@ -138,6 +138,14 @@ npm run start:dev
 
 ---
 
+## Usage
+
+* **Write Commands & Event Streams:** Submit compensation, balance, deduction, and tax levy operations to the Spring Boot write engine and publish/consume domain events via **Apache Kafka** (with legacy schemas transformed through the **Upcaster** pipeline).
+* **Read Models & GraphQL:** Query projected compensation and tax read models in **MongoDB** through **GraphQL**.
+* **AI Read Sidecar & Graph Workflows:** Call the **NestJS** AI Read Sidecar endpoints to run hybrid **Mongoose** / vector retrieval, execute **Neo4j** Cypher and **GDS** (**PageRank** / **Louvain**) queries, stream **Vercel AI SDK** responses, and run **LangGraph** policy workflows before dispatching approved command events back to **Apache Kafka**.
+
+---
+
 ## Research & Infrastructure Sponsorship
 
 Independent engineering work on regulatory computation, event-sourced architectures, and high-throughput distributed systems requires sustained research time and dedicated compute infrastructure.
@@ -147,14 +155,6 @@ Institutional partners, engineering leaders, and supporters who wish to back thi
 * **GitHub Sponsors:** [github.com/sponsors/brucethagwana](https://github.com/sponsors/brucethagwana)
 * **Ko-fi:** [ko-fi.com/brucethagwana](https://ko-fi.com/brucethagwana)
 * **PayPal:** [paypal.me/BruceThagwana](https://www.paypal.me/BruceThagwana)
-
----
-
-## Usage
-
-* **Write Commands & Event Streams:** Submit compensation, balance, deduction, and tax levy operations to the Spring Boot write engine and publish/consume domain events via **Apache Kafka** (with legacy schemas transformed through the **Upcaster** pipeline).
-* **Read Models & GraphQL:** Query projected compensation and tax read models in **MongoDB** through **GraphQL**.
-* **AI Read Sidecar & Graph Workflows:** Call the **NestJS** AI Read Sidecar endpoints to run hybrid **Mongoose** / vector retrieval, execute **Neo4j** Cypher and **GDS** (**PageRank** / **Louvain**) queries, stream **Vercel AI SDK** responses, and run **LangGraph** policy workflows before dispatching approved command events back to **Apache Kafka**.
 
 ---
 
