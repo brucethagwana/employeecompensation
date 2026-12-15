@@ -32,6 +32,7 @@ Welcome to **Fiscal**, a production-minded financial and compensation architectu
 * [Installation](#installation)
 * [Running the Application](#running-the-application)
 * [Usage](#usage)
+* [Research & Infrastructure Sponsorship](#research--infrastructure-sponsorship)
 * [License](#license)
 
 ---
@@ -134,6 +135,18 @@ cd ai-read-sidecar
 npm install
 npm run start:dev
 ```
+
+---
+
+## Research & Infrastructure Sponsorship
+
+Independent engineering work on regulatory computation, event-sourced architectures, and high-throughput distributed systems requires sustained research time and dedicated compute infrastructure.
+
+Institutional partners, engineering leaders, and supporters who wish to back this work can contribute via:
+
+* **GitHub Sponsors:** [github.com/sponsors/brucethagwana](https://github.com/sponsors/brucethagwana)
+* **Ko-fi:** [ko-fi.com/brucethagwana](https://ko-fi.com/brucethagwana)
+* **PayPal:** [paypal.me/BruceThagwana](https://www.paypal.me/BruceThagwana)
 
 ---
 
